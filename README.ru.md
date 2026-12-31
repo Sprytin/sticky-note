@@ -37,6 +37,10 @@ open "/Applications/Sticky Note.app"
 
 По умолчанию в `~/work/todo.md`, это обычный список Markdown. Чтобы взять дела из «Напоминаний», выбери в меню «Подключить Reminders…». Сама программа в сеть не ходит.
 
+## Написать
+
+[sprytin4job@gmail.com](mailto:sprytin4job@gmail.com)
+
 ## Лицензия
 
 [Apache 2.0](LICENSE)

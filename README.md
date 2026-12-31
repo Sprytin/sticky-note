@@ -4,7 +4,7 @@ A small glass to-do note that floats above every window on your Mac. It has a fo
 
 [Русская версия](README.ru.md)
 
-<p align="center"><img src="docs/cat.webp" width="420" alt="A note with tasks and a focus timer; a Siamese cat walks along its top edge and jumps down when a task is done"></p>
+<p align="center"><img src="docs/cat.en.webp" width="420" alt="A note with tasks and a focus timer; a Siamese cat walks along its top edge and jumps down when a task is done"></p>
 
 ## What it does
 
@@ -15,11 +15,11 @@ A small glass to-do note that floats above every window on your Mac. It has a fo
 - **A cat.** Seven coats. It sleeps, stretches, watches the pointer and jumps for joy when you finish a task. It is off until you pick one in the menu.
 - **15 languages**, light and dark themes, clear and tinted glass.
 
-<p align="center"><img src="docs/focus.webp" width="420" alt="Starting the focus timer, finishing a task, taking a break"></p>
+<p align="center"><img src="docs/focus.en.webp" width="420" alt="Starting the focus timer, finishing a task, taking a break"></p>
 
-<p align="center"><img src="docs/hover.webp" width="640" alt="The cat wakes up and follows the pointer"></p>
+<p align="center"><img src="docs/hover.en.webp" width="640" alt="The cat wakes up and follows the pointer"></p>
 
-The recordings show the Russian interface; the app follows the language of your system.
+The app follows the language of your system.
 
 ## Install
 
@@ -60,6 +60,10 @@ Swift, AppKit, SwiftUI and Metal, with no dependencies and no Xcode project: `bu
 | `Resources` | translations and menu icons |
 
 To try it on another file: `STICKY_FILE=/tmp/todo.md "Sticky Note.app/Contents/MacOS/StickyNote"`.
+
+## Contact
+
+[sprytin4job@gmail.com](mailto:sprytin4job@gmail.com)
 
 ## License
 

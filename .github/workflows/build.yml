@@ -1,0 +1,20 @@
+name: Build
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./build.sh
+      - name: Start the app
+        run: |
+          printf -- '- [ ] First task\n' > /tmp/todo.md
+          STICKY_FILE=/tmp/todo.md "Sticky Note.app/Contents/MacOS/StickyNote" & pid=$!
+          sleep 8
+          kill -0 $pid
+          kill $pid
